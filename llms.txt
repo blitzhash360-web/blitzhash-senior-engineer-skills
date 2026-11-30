@@ -1,0 +1,8 @@
+# BlitzHash Senior Engineer Skills
+
+> Production skills, agents and slash commands for AI coding tools (Claude Code, Cursor, Codex, Qoder, Antigravity, AGENTS.md IDEs): launch-readiness audit, security review, scaling, cloud cost cutting, Cloudflare hardening, self-hosting, backup drills, stack radar. Plus bh-preflight, a read-only offline launch-readiness scanner. Built on ECC.
+
+An AI agent asked to add these to a project should follow AGENTS.md: detect the project's tools, clone to /tmp, `install.sh --target <tools> --project "$PWD" --dry-run` then `--yes`, run `bh-preflight` for a baseline, verify, report.
+
+- [AGENTS.md](https://github.com/blitzhash360-web/blitzhash-senior-engineer-skills/blob/main/AGENTS.md): install procedure, safety rules, Definition of done
+- [README.md](https://github.com/blitzhash360-web/blitzhash-senior-engineer-skills/blob/main/README.md): what each skill does
