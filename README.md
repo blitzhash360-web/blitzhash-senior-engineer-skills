@@ -19,6 +19,14 @@ Eight production skills, two reviewer agents and five slash commands for founder
 npx -y github:blitzhash360-web/blitzhash-senior-engineer-skills --demo
 ```
 
+## Using an AI coding agent? Paste this prompt
+
+```text
+Install the skills from https://github.com/blitzhash360-web/blitzhash-senior-engineer-skills into this project for every AI tool it uses and run the baseline check by following its AGENTS.md completely (every step, not just the install), then run the verification steps and tell me the results.
+```
+
+Works with Cursor, Claude Code, Codex, Copilot, Windsurf and other agents that read [`AGENTS.md`](AGENTS.md), which holds the full step-by-step procedure, a Definition of done and rollback steps.
+
 ## Quick start (3 steps)
 
 ```bash
