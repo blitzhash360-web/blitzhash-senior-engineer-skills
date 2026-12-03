@@ -112,7 +112,7 @@ These skills catch the common, expensive mistakes. A production launch for a rea
 - **A restore drill on the real production backups**, timed, with the result written down.
 - **Compliance basics** if you hold personal, health or payment data (privacy policy, data retention, processor agreements).
 
-Want a senior team to look at yours? Get a free assessment at **[blitzhash.com](https://blitzhash.com)**.
+Want a senior team to look at yours? Book a 15-minute launch review at **[blitzhash.com/check](https://blitzhash.com/check?utm_source=github&utm_medium=readme&utm_campaign=blitzhash-senior-engineer-skills)**.
 
 ## Development
 
